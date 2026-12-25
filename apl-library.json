@@ -1,0 +1,20 @@
+{
+  "name": "channelintensities",
+  "package": "channelintensities",
+  "version": "1.0.0",
+  "title": "مكتبة channelintensities للغة APL",
+  "description": "مكتبة channelintensities للغة APL. كلمات عربية للغة APL تلف حزمة channelintensities.",
+  "entry": "channelintensities_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "channelintensities"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "channelintensities"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-channelintensities"
+}
